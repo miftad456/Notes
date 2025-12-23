@@ -1,0 +1,41 @@
+@use '../../../styles/variables' as *;
+
+.app-header {
+    background: white;
+    padding: 1rem 2rem;
+    box-shadow: $shadow-sm;
+    border-bottom: 1px solid $border-color;
+
+    .header-content {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: $primary-color;
+        text-decoration: none;
+    }
+
+    nav {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+
+        .user-nav,
+        .auth-nav {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .welcome-text {
+            color: $text-secondary;
+            font-weight: 500;
+        }
+    }
+}

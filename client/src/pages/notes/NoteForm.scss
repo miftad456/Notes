@@ -1,0 +1,53 @@
+@use '../../styles/variables' as *;
+
+.note-form-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: white;
+  border-radius: $border-radius-lg;
+  box-shadow: $shadow-md;
+
+  h1 {
+    margin-bottom: 2rem;
+    color: $text-primary;
+    font-weight: 700;
+  }
+
+  .editor-container {
+    margin-bottom: 2rem;
+
+    label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+      color: $text-primary;
+    }
+
+    .quill {
+      background: white;
+      border-radius: $border-radius-md;
+
+      .ql-toolbar {
+        border-top-left-radius: $border-radius-md;
+        border-top-right-radius: $border-radius-md;
+        border-color: $border-color;
+      }
+
+      .ql-container {
+        border-bottom-left-radius: $border-radius-md;
+        border-bottom-right-radius: $border-radius-md;
+        border-color: $border-color;
+        font-family: inherit;
+        font-size: 1rem;
+        min-height: 300px;
+      }
+    }
+  }
+
+  .form-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+}
